@@ -1,23 +1,16 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <meta
-    name="description"
-    content="Implantare Odontologia. Cuidado, atenção e tecnologia para a saúde do seu sorriso."
-  >
+  <meta name="description" content="Implantare Odontologia. Cuidado, atenção e tecnologia para a saúde do seu sorriso.">
 
   <title>Implantare Odontologia | Seu sorriso merece cuidado</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
@@ -25,7 +18,7 @@
 
 <body>
 
-  <!-- CABEÇALHO -->
+  <!-- CABEÇALHO E NAVEGAÇÃO -->
   <header class="cabecalho" id="inicio">
     <div class="container navegacao">
 
@@ -33,15 +26,21 @@
         <img src="assets/implantarelogo.png" alt="Implantare Odontologia">
       </a>
 
-      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <input
+        type="checkbox"
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-label="Abrir ou fechar menu"
+        aria-expanded="false"
+      >
 
-      <label for="menu-toggle" class="menu-icone" aria-label="Abrir menu">
+      <label for="menu-toggle" class="menu-icone" aria-hidden="true">
         <span></span>
         <span></span>
         <span></span>
       </label>
 
-      <nav class="menu">
+      <nav class="menu" id="menu" aria-label="Navegação principal">
         <a href="#inicio">Início</a>
         <a href="#sobre">A clínica</a>
         <a href="#atendimento">Atendimento</a>
@@ -67,9 +66,8 @@
           </h1>
 
           <p class="hero-descricao">
-            Odontologia com atenção, tecnologia e cuidado
-            para proporcionar uma experiência acolhedora
-            em cada etapa.
+            Odontologia com atenção, tecnologia e cuidado para proporcionar
+            uma experiência acolhedora em cada etapa.
           </p>
 
           <div class="hero-acoes">
@@ -100,10 +98,7 @@
               poster="assets/imagens/dentista.jpg"
               aria-label="Dentista conversando com paciente"
             >
-              <source
-                src="assets/imagens/videos/dentista-conversando.mp4"
-                type="video/mp4"
-              >
+              <source src="assets/imagens/videos/dentista-conversando.mp4" type="video/mp4">
               Seu navegador não suporta vídeos.
             </video>
 
@@ -146,6 +141,7 @@
 
           <div class="sobre-detalhe">
             <span class="sobre-icone">✦</span>
+
             <div>
               <strong>Seu sorriso importa.</strong>
               <p>Cuidado e atenção em cada atendimento.</p>
@@ -162,15 +158,14 @@
           </h2>
 
           <p>
-            Acreditamos que uma boa experiência odontológica
-            começa com escuta, atenção e respeito às
-            necessidades de cada paciente.
+            Acreditamos que uma boa experiência odontológica começa com
+            escuta, atenção e respeito às necessidades de cada paciente.
           </p>
 
           <p>
-            Nosso propósito é oferecer um atendimento
-            acolhedor, com orientação clara e atenção
-            aos detalhes durante cada etapa do cuidado.
+            Nosso propósito é oferecer um atendimento acolhedor, com
+            orientação clara e atenção aos detalhes durante cada etapa
+            do cuidado.
           </p>
 
           <a href="#atendimento" class="link-seta">
@@ -194,15 +189,14 @@
           </h2>
 
           <p>
-            Cada paciente tem necessidades próprias.
-            Por isso, a avaliação individual é importante
-            para orientar os cuidados com a saúde bucal.
+            Cada paciente tem necessidades próprias. Por isso, a avaliação
+            individual é importante para orientar os cuidados com a saúde bucal.
           </p>
 
           <p>
-            Nosso compromisso é oferecer atenção durante
-            o atendimento, esclarecendo dúvidas e ajudando
-            você a compreender as possibilidades de cuidado.
+            Nosso compromisso é oferecer atenção durante o atendimento,
+            esclarecendo dúvidas e ajudando você a compreender as
+            possibilidades de cuidado.
           </p>
 
           <a href="#agendamento" class="botao botao-principal">
@@ -213,10 +207,7 @@
         <div class="bloco-video revelar">
           <div class="video-moldura">
             <video muted loop playsinline preload="metadata" controls>
-              <source
-                src="assets/imagens/videos/dentista-examinando.mp4"
-                type="video/mp4"
-              >
+              <source src="assets/imagens/videos/dentista-examinando.mp4" type="video/mp4">
               Seu navegador não suporta vídeos.
             </video>
           </div>
@@ -234,10 +225,7 @@
         <div class="bloco-video revelar">
           <div class="video-moldura">
             <video muted loop playsinline preload="metadata" controls>
-              <source
-                src="assets/imagens/videos/recepcao-clinica.mp4"
-                type="video/mp4"
-              >
+              <source src="assets/imagens/videos/recepcao-clinica.mp4" type="video/mp4">
               Seu navegador não suporta vídeos.
             </video>
           </div>
@@ -254,14 +242,14 @@
           </h2>
 
           <p>
-            Um atendimento atencioso começa com acolhimento,
-            escuta e respeito às necessidades de cada pessoa.
+            Um atendimento atencioso começa com acolhimento, escuta e
+            respeito às necessidades de cada pessoa.
           </p>
 
           <p>
-            Queremos que você se sinta confortável para
-            conversar, esclarecer suas dúvidas e conhecer
-            os cuidados indicados para sua saúde bucal.
+            Queremos que você se sinta confortável para conversar,
+            esclarecer suas dúvidas e conhecer os cuidados indicados
+            para sua saúde bucal.
           </p>
 
           <a href="#agendamento" class="link-seta">
@@ -277,9 +265,7 @@
       <div class="container tecnologia-grid">
 
         <div class="tecnologia-conteudo revelar">
-          <span class="etiqueta etiqueta-clara">
-            PLANEJAMENTO ODONTOLÓGICO
-          </span>
+          <span class="etiqueta etiqueta-clara">PLANEJAMENTO ODONTOLÓGICO</span>
 
           <h2>
             Tecnologia a favor
@@ -287,14 +273,14 @@
           </h2>
 
           <p>
-            Os exames de imagem podem auxiliar na avaliação
-            e no planejamento dos tratamentos odontológicos,
-            conforme a necessidade de cada paciente.
+            Os exames de imagem podem auxiliar na avaliação e no
+            planejamento dos tratamentos odontológicos, conforme
+            a necessidade de cada paciente.
           </p>
 
           <p>
-            A escolha dos exames e dos procedimentos depende
-            da avaliação realizada pelo profissional.
+            A escolha dos exames e dos procedimentos depende da
+            avaliação realizada pelo profissional.
           </p>
 
           <a href="#agendamento" class="botao botao-branco">
@@ -305,10 +291,7 @@
         <div class="tecnologia-video revelar">
           <div class="video-moldura video-moldura-clara">
             <video muted loop playsinline preload="metadata" controls>
-              <source
-                src="assets/imagens/videos/dentista-radiografia.mp4"
-                type="video/mp4"
-              >
+              <source src="assets/imagens/videos/dentista-radiografia.mp4" type="video/mp4">
               Seu navegador não suporta vídeos.
             </video>
           </div>
@@ -334,55 +317,170 @@
           </h2>
 
           <p>
-            Converse com nossa equipe para conhecer os
-            tratamentos disponíveis e saber qual avaliação
-            é adequada para suas necessidades.
+            Converse com nossa equipe para conhecer os tratamentos
+            disponíveis e saber qual avaliação é adequada para
+            suas necessidades.
           </p>
         </div>
 
-        <div class="tratamentos-grid">
+        <!-- PESQUISA E FILTROS -->
+        <div class="catalogo-controles">
 
-          <article class="tratamento-card revelar">
+          <label for="buscaTratamentos">
+            Pesquise uma área de cuidado
+          </label>
+
+          <input
+            type="search"
+            id="buscaTratamentos"
+            placeholder="Ex.: prevenção, estética..."
+            autocomplete="off"
+          >
+
+          <p class="catalogo-ajuda">
+            Você também pode selecionar uma categoria para filtrar os resultados.
+          </p>
+
+          <div
+            class="filtros-catalogo"
+            role="group"
+            aria-label="Filtrar tratamentos por categoria"
+          >
+            <button type="button" class="filtro-ativo" data-filtro="todos" aria-pressed="true">
+              Todos
+            </button>
+
+            <button type="button" data-filtro="prevenção" aria-pressed="false">
+              Prevenção
+            </button>
+
+            <button type="button" data-filtro="estética" aria-pressed="false">
+              Estética
+            </button>
+
+            <button type="button" data-filtro="reabilitação" aria-pressed="false">
+              Reabilitação
+            </button>
+          </div>
+
+        </div>
+
+        <!-- RESUMO DO CATÁLOGO -->
+        <div class="resumo-catalogo" id="resumoCatalogo" aria-live="polite">
+          <span id="totalTratamentos">6 áreas disponíveis</span>
+          <span id="tempoMedio">Tempo médio de consulta: 40 minutos</span>
+        </div>
+
+        <!-- OS CARDS SÃO MONTADOS PELO JAVASCRIPT -->
+        <div class="tratamentos-grid" id="listaTratamentos" aria-live="polite">
+
+          <article class="tratamento-card">
             <span class="tratamento-icone">✦</span>
             <h3>Prevenção</h3>
-            <p>
-              Cuidados preventivos e orientações para
-              manter a saúde bucal.
-            </p>
+            <p>Cuidados preventivos e orientações para manter a saúde bucal.</p>
             <a href="#agendamento">Saiba mais →</a>
           </article>
 
-          <article class="tratamento-card revelar">
+          <article class="tratamento-card">
             <span class="tratamento-icone">◈</span>
             <h3>Estética dental</h3>
-            <p>
-              Conheça as possibilidades de cuidado
-              estético para o seu sorriso.
-            </p>
+            <p>Conheça as possibilidades de cuidado estético para o seu sorriso.</p>
             <a href="#agendamento">Saiba mais →</a>
           </article>
 
-          <article class="tratamento-card revelar">
+          <article class="tratamento-card">
             <span class="tratamento-icone">◇</span>
             <h3>Implantodontia</h3>
-            <p>
-              Avaliação individual para conhecer
-              as possibilidades de reabilitação oral.
-            </p>
+            <p>Avaliação individual para conhecer as possibilidades de reabilitação oral.</p>
             <a href="#agendamento">Saiba mais →</a>
           </article>
 
         </div>
 
-        <p class="nota-tratamentos">
-          Os serviços devem ser confirmados com a clínica
-          antes da publicação deste site.
+        <p class="nenhum-resultado" id="nenhumResultado" hidden>
+          Nenhuma área encontrada. Tente outro termo.
         </p>
+
+        <p class="nota-tratamentos">
+          As informações são apresentadas de forma geral. A indicação
+          de qualquer procedimento depende de avaliação odontológica.
+        </p>
+
+        <!-- DICA DE SAÚDE BUCAL -->
+        <div class="curiosidade-painel">
+
+          <div>
+            <span class="etiqueta">UM DETALHE SOBRE O SORRISO</span>
+
+            <h3>Pequenos cuidados fazem parte da rotina.</h3>
+
+            <p>
+              Use o botão para ver uma dica simples de saúde bucal.
+            </p>
+
+            <button
+              type="button"
+              class="botao botao-secundario"
+              id="botaoDica"
+              aria-expanded="false"
+              aria-controls="dicaSorriso"
+            >
+              Ver dica
+            </button>
+
+            <p id="dicaSorriso" class="dica-sorriso" hidden>
+              Escovar os dentes com atenção e usar fio dental diariamente
+              ajudam a manter a higiene bucal. Em caso de dúvidas,
+              converse com um dentista.
+            </p>
+          </div>
+
+          <div class="sorriso-ilustracao">
+
+            <svg viewBox="0 0 220 150" role="img" aria-labelledby="tituloSvg descricaoSvg">
+              <title id="tituloSvg">Ilustração de um sorriso</title>
+              <desc id="descricaoSvg">
+                Desenho simples de um sorriso com contorno azul e dentes claros.
+              </desc>
+
+              <path
+                d="M24 38 Q110 126 196 38"
+                fill="none"
+                stroke="#176b9e"
+                stroke-width="9"
+                stroke-linecap="round"
+              />
+
+              <path
+                d="M48 62 Q110 100 172 62 L162 91 Q110 116 58 91 Z"
+                fill="#ffffff"
+                stroke="#45b9c6"
+                stroke-width="3"
+              />
+
+              <path
+                d="M83 78 L82 101 M110 85 L110 108 M137 78 L138 101"
+                stroke="#dce9ee"
+                stroke-width="3"
+              />
+            </svg>
+
+            <canvas
+              id="canvasSorriso"
+              width="220"
+              height="150"
+              aria-label="Ilustração decorativa de um sorriso desenhada com Canvas"
+            >
+              Ilustração de um sorriso.
+            </canvas>
+
+          </div>
+        </div>
 
       </div>
     </section>
 
-    <!-- AGENDAMENTO -->
+    <!-- FORMULÁRIO DE AGENDAMENTO ORIGINAL -->
     <section class="agendamento" id="agendamento">
       <div class="agendamento-container">
 
@@ -450,6 +548,7 @@
           </div>
 
           <div class="campo campo-duplo">
+
             <div>
               <label for="data">Data preferida *</label>
               <input type="date" id="data" name="data" required>
@@ -457,16 +556,19 @@
 
             <div>
               <label for="periodo">Melhor período *</label>
+
               <select id="periodo" name="periodo" required>
                 <option value="">Selecione</option>
                 <option value="Manhã">Manhã</option>
                 <option value="Tarde">Tarde</option>
               </select>
             </div>
+
           </div>
 
           <div class="campo">
             <label for="observacoes">Observações (opcional)</label>
+
             <textarea
               id="observacoes"
               name="observacoes"
@@ -477,6 +579,7 @@
 
           <label class="campo-consentimento">
             <input type="checkbox" id="consentimento" required>
+
             <span>
               Autorizo o uso destes dados para contato sobre esta
               solicitação de agendamento.
@@ -516,9 +619,8 @@
           a disponibilidade de horários.
         </p>
 
-        <!-- SUBSTITUA PELO WHATSAPP OFICIAL DA CLÍNICA -->
         <a
-          href="https://wa.me/5583999999999"
+          href="https://wa.me/5583998354850"
           class="botao botao-branco"
           target="_blank"
           rel="noopener noreferrer"
@@ -535,6 +637,7 @@
   <footer class="rodape">
 
     <div class="container rodape-conteudo">
+
       <a href="#inicio" class="logo logo-rodape">
         <img src="assets/implantarelogo.png" alt="Implantare Odontologia">
       </a>
@@ -543,7 +646,10 @@
         Implantare Odontologia — Cuidado e atenção para o seu sorriso.
       </p>
 
-      <a href="#inicio" class="voltar-topo">Voltar ao início ↑</a>
+      <a href="#inicio" class="voltar-topo">
+        Voltar ao início ↑
+      </a>
+
     </div>
 
     <div class="container rodape-final">
@@ -557,7 +663,7 @@
 
   <!-- BOTÃO FLUTUANTE DO WHATSAPP -->
   <a
-    href="https://wa.me/5583999999999"
+    href="https://wa.me/5583998354850"
     class="whatsapp-flutuante"
     target="_blank"
     rel="noopener noreferrer"
@@ -565,6 +671,85 @@
   >
     WhatsApp
   </a>
+
+  <!-- JANELA DE SOLICITAÇÃO DE INFORMAÇÕES -->
+  <div
+    class="modal-informacoes"
+    id="modalInformacoes"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="tituloModalInformacoes"
+    aria-describedby="descricaoModalInformacoes"
+    hidden
+  >
+
+    <div class="modal-informacoes-conteudo">
+
+      <button
+        type="button"
+        class="modal-fechar"
+        id="fecharModalInformacoes"
+        aria-label="Fechar janela"
+      >
+        &times;
+      </button>
+
+      <span class="etiqueta">IMPLANTARE ODONTOLOGIA</span>
+
+      <h2 id="tituloModalInformacoes">
+        Solicite mais informações
+      </h2>
+
+      <p id="descricaoModalInformacoes">
+        Preencha seus dados para receber informações sobre o tratamento.
+      </p>
+
+      <div class="modal-tratamento">
+        <span>Tratamento selecionado:</span>
+        <strong id="tratamentoSelecionado">Nenhum tratamento selecionado</strong>
+      </div>
+
+      <form id="formInformacoes">
+
+        <div class="campo">
+          <label for="nomeSolicitante">Seu nome completo *</label>
+
+          <input
+            type="text"
+            id="nomeSolicitante"
+            name="nomeSolicitante"
+            placeholder="Digite seu nome"
+            autocomplete="name"
+            required
+          >
+        </div>
+
+        <div class="campo">
+          <label for="whatsappSolicitante">Seu WhatsApp *</label>
+
+          <input
+            type="tel"
+            id="whatsappSolicitante"
+            name="whatsappSolicitante"
+            placeholder="(83) 99999-9999"
+            autocomplete="tel"
+            required
+          >
+        </div>
+
+        <button type="submit" class="botao-agendamento">
+          Enviar pelo WhatsApp
+        </button>
+
+        <p class="modal-aviso">
+          Ao continuar, seus dados serão incluídos na mensagem enviada
+          para o WhatsApp da Implantare.
+        </p>
+
+      </form>
+
+    </div>
+  </div>
 
 </body>
 </html>
